@@ -1,0 +1,6 @@
+python-multipart
+fastapi
+uvicorn[standard]
+python-dotenv
+google-generativeai
+firebase-admin
