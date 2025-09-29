@@ -4,3 +4,7 @@ uvicorn[standard]
 python-dotenv
 google-generativeai
 firebase-admin
+aiofiles
+Pillow
+PyMuPDF
+websockets
