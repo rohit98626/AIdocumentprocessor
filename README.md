@@ -1,4 +1,4 @@
-# AI-Powered Document Processing System 🤖📄
+# IntelliDoc AI Document Processing System 🤖📄
 
 > **Production-grade Classify → Extract → Validate → Review pipeline**
 
