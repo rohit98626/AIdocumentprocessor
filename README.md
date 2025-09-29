@@ -29,17 +29,52 @@ Key goals:
 ## 📁 Project Structure
 
 ```
-.
-├── backend/
-│   ├── .env                   # local environment variables (ignored by git)
-│   ├── main.py                # FastAPI application
-│   ├── requirements.txt       # Python dependencies
-│   ├── validation_rules.py    # Business validation logic
-│   └── serviceAccountKey.json # Firestore credentials (ignored by git)
-├── frontend/
-│   └── index.html             # Single-page frontend (connects to backend)
-├── .gitignore
-└── README.md
+aidocument/
+├── 📁 backend/                          # FastAPI Backend
+│   ├── 📄 main.py                      # Main FastAPI application
+│   ├── 📄 validation_rules.py          # Data validation logic
+│   ├── 📄 requirements.txt             # Python dependencies
+│   ├── 📄 serviceaccountkey.json       # Firebase credentials
+│   ├── 📁 __pycache__/                 # Python cache files
+│   └── 📁 venv/                        # Python virtual environment
+│       ├── 📁 Include/                 # Python headers
+│       ├── 📁 Lib/                     # Python libraries
+│       │   └── 📁 site-packages/      # Installed packages
+│       ├── 📁 Scripts/                 # Executable scripts
+│       │   ├── 📄 activate             # Virtual env activation
+│       │   ├── 📄 python.exe          # Python interpreter
+│       │   ├── 📄 pip.exe              # Package installer
+│       │   ├── 📄 uvicorn.exe          # ASGI server
+│       │   └── 📄 ... (other tools)    # Other Python tools
+│       └── 📄 pyvenv.cfg               # Virtual env config
+│
+├── 📁 frontend/                        # React Frontend
+│   ├── 📁 src/                         # Source code
+│   │   ├── 📁 components/              # React components
+│   │   │   ├── 📄 Dashboard.js         # Main dashboard
+│   │   │   ├── 📄 FileUpload.js        # File upload interface
+│   │   │   ├── 📄 JobHistory.js        # Job history list
+│   │   │   ├── 📄 Navigation.js        # Navigation bar
+│   │   │   ├── 📄 ResultsViewer.js     # Results display
+│   │   │   └── 📄 Statistics.js        # Analytics dashboard
+│   │   ├── 📁 contexts/                # React contexts
+│   │   │   ├── 📄 JobContext.js        # Job management state
+│   │   │   └── 📄 WebSocketContext.js  # WebSocket handling
+│   │   ├── 📄 App.js                   # Main app component
+│   │   ├── 📄 index.js                 # App entry point
+│   │   └── 📄 index.css                # Global styles
+│   ├── 📁 public/                      # Static assets
+│   │   ├── 📄 index.html               # HTML template
+│   │   └── 📄 manifest.json            # PWA manifest
+│   ├── 📁 node_modules/                # Node.js dependencies (ignored by Git)
+│   ├── 📄 package.json                 # Node.js dependencies
+│   ├── 📄 package-lock.json            # Dependency lock file
+│   ├── 📄 tailwind.config.js           # Tailwind CSS config
+│   └── 📄 postcss.config.js            # PostCSS config
+│
+├── 📁 .git/                            # Git repository data
+├── 📄 README.md                        # Project documentation
+└── 📄 .gitignore                       # Git ignore rules
 ```
 
 ## 🛠️ Technology Stack
@@ -100,7 +135,38 @@ uvicorn main:app --reload
 
 ### 3. Frontend setup
 
-Open `frontend/index.html` in your browser (or serve it via a static server). It will call the backend endpoints.
+---
+### 📋 Prerequisites
+- **Node.js 16+** ([Download](https://nodejs.org/))
+- **npm** (comes with Node.js) or **yarn** ([Download](https://yarnpkg.com/))
+- **Backend running** on `http://localhost:8000`
+
+### 🚀 Quick Start
+
+1. **Navigate to frontend directory**
+   ```bash
+   cd frontend
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+3. **Start development server**
+   ```bash
+   npm start
+   # or
+   yarn start
+   ```
+
+4. **Open in browser**
+   - Frontend will be available at: `http://localhost:3000`
+   - The app will automatically reload when you make changes
+
+---
 
 ## 🧩 Configuration & Environment
 
